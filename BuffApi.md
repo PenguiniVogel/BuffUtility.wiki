@@ -7,13 +7,16 @@ Purpose: No clue. <br>
 Query parameters: [_=](#_)
 
 #### /steam_inventory
-
 Purpose: Loads the steam inventory for the specified game. <br>
 Query parameters: [_=](#_) [game=](#game) [force=](#force) [page_num=](#page_num) [page_size=](#page_size) [search=](#search) [state=](#state) [sort_by=](#sort_by)
 
 #### /backpack
 Purpose: Gets the backpack inventory for the specified game. <br>
 Query parmeters: [_=](#_) [game=](#game) [page_num=](#page_num)
+
+#### /goods
+Purpose: Loads the specified goods. <br>
+Query parameters: [_=](#_) [game=](#game) [page_num=](#page_num) [page_size=](#page_size) [search=](#search) 
 
 ***
 
