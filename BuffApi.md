@@ -1,6 +1,9 @@
-## Buff Api URL Collection
+## Buff Api (Browser) URL Collection
 
 Base url: `https://buff.163.com/api/market`
+
+#### /market
+
 
 #### /sell_order
 Purpose: Gets sell listings for the specified item <br>
@@ -29,6 +32,38 @@ Query parmeters: [_=](#_) [game=](#game) [page_num=](#page_num)
 #### /goods
 Purpose: Loads the specified goods. <br>
 Query parameters: [_=](#_) [game=](#game) [page_num=](#page_num) [page_size=](#page_size) [search=](#search) 
+
+## Buff Api (App) URL Collection
+
+Base url: `https://buff.163.com/api/market`
+
+#### /sell_order/gold_sticker
+Purpose: Gets all weapons with golden stickers <br>
+Query parameters: [_=](#_) [game=](#game) [page_num=](#page_num) [page_size=](#page_size) [tournament_name](#tournament_name) [min_gold_sticker_count](#min_gold_sticker_count)
+
+#### /sell_order/katowice_14
+Purpose: Get all weapons with Katowice 2014 stickers <br>
+Query parameters:
+
+#### /sell_order/low_paintwear
+Purpose: Get all weapons with low float <br>
+Query parameters:
+
+#### /sell_order/sticker_combos
+Purpose: Get all weapons with sticker combinations <br>
+Query parameters:
+
+#### /sell_order/doppler_gems
+Purpose: Get all doppler gems <br>
+Query parameters:
+
+#### /sell_order/special_float
+Purpose: Get all weapons with special float <br>
+Query parameters:
+
+#### /sell_order/price_drops
+Purpose: Get price drops <br>
+Query parameters:
 
 ***
 
